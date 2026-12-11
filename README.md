@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0011-container-with-most-water) |
 | [0344-reverse-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0344-reverse-string) |
+| [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
 ## String
 |  |
 | ------- |
@@ -14,8 +15,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0011-container-with-most-water) |
+| [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0011-container-with-most-water) |
+| [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
+## Sorting
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
