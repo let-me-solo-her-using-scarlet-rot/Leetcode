@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0412-fizz-buzz) |
 ## Array
 |  |
 | ------- |
@@ -36,4 +37,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1109-corporate-flight-bookings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1109-corporate-flight-bookings) |
 | [1732-find-the-highest-altitude](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1732-find-the-highest-altitude) |
+## Math
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
