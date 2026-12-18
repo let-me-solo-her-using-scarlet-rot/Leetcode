@@ -9,9 +9,7 @@ class Solution:
             var = x
         while var > 0:
             r = var % 10
-            if check and (s > ((((2**31))-r)//10)):
-                return 0
-            elif not(check) and (s > (((((2**31))-1)-r)//10)):
+            if (check and (s > ((((2**31))-r)//10)) or (not(check) and (s > (((((2**31))-1)-r)//10)))):
                 return 0
             s = 10 * s + r
             var = var // 10
