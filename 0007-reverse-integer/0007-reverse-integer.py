@@ -1,12 +1,23 @@
 class Solution:
     def reverse(self, x: int) -> int:
         s = 0
-        sign = -1 if x < 0 else 1
-        x = abs(x)
-        while x > 0:
-            r = x % 10
-            if s > (2**31-1-r)//10:
+        var = 0
+        check = x < 0
+        if x < 0:
+            var = -1 * x
+        else:
+            var = x
+        while var > 0:
+            r = var % 10
+            if (check and (s > ((((2**31))-r)//10))):
                 return 0
-            s = s * 10 + r
-            x = x // 10
-        return sign * s
+            elif not(check) and (s > (((((2**31))-1)-r)//10)):
+                return 0
+            s = 10 * s + r
+            var = var // 10
+        if check:
+            return -1*s
+        return s
+
+
+            
