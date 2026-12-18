@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0011-container-with-most-water) |
 | [0189-rotate-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1109-corporate-flight-bookings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1109-corporate-flight-bookings) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0007-reverse-integer) |
 | [0189-rotate-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
@@ -55,4 +57,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
