@@ -3,10 +3,10 @@ class Solution:
         """
         Do not return anything, modify s in-place instead.
         """
-        pnt1 = 0
-        pnt2 = len(s)-1
-        while pnt1 < pnt2:
-            s[pnt1], s[pnt2] = s[pnt2], s[pnt1]
-            pnt1 += 1
-            pnt2 -= 1
+        p1 = 0
+        p2 = len(s)-1
+        while p1 < p2:
+            s[p1], s[p2] = s[p2], s[p1]
+            p1 += 1
+            p2 -= 1
         
