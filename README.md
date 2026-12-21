@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0011-container-with-most-water) |
+| [0041-first-missing-positive](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0041-first-missing-positive) |
 | [0189-rotate-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0485-max-consecutive-ones) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0041-first-missing-positive) |
 | [0205-isomorphic-strings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
