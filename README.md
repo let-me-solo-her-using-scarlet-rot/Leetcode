@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0796-rotate-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0796-rotate-string) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Array
 |  |
@@ -95,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
