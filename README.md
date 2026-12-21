@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
 |  |
