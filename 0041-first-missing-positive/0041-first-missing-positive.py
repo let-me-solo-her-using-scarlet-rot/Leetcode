@@ -1,20 +1,18 @@
 class Solution:
     def firstMissingPositive(self, nums: list[int]) -> int:
         i = 0
-        while i < len(nums):
+        n = len(nums)
+        while  i < n:
             x = nums[i]
-            if (x <= 0) or (nums[i] > len(nums)):
+            if x <= 0 or x > n:
+                i += 1
+            elif nums[x-1] == x:
                 i += 1
             else:
-                if nums[i] == i + 1:
-                    i += 1
-                else:
-                    if nums[i] == nums[x-1]:
-                        i += 1
-                    else:
-                        nums[i], nums[x-1] = nums[x-1], nums[i]
-        
-        for j in range(len(nums)):
-            if j+1 != nums[j]:
+               nums[x-1], nums[i] = nums[i], nums[x-1]
+
+        for j in range(n):
+            if nums[j] != j+1:
                 return j+1
-        return len(nums) + 1
+        return n + 1
+
