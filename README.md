@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0796-rotate-string) |
+| [1903-largest-odd-number-in-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Array
 |  |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0011-container-with-most-water) |
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
+| [1903-largest-odd-number-in-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Sorting
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0412-fizz-buzz) |
+| [1903-largest-odd-number-in-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Simulation
 |  |
 | ------- |
