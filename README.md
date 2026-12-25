@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1109-corporate-flight-bookings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1109-corporate-flight-bookings) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1732-find-the-highest-altitude](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1732-find-the-highest-altitude) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Greedy
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0041-first-missing-positive) |
 | [0205-isomorphic-strings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## String Matching
 |  |
 | ------- |
