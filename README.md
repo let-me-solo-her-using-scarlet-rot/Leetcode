@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
 ## String
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1109-corporate-flight-bookings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1109-corporate-flight-bookings) |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Timsort
@@ -106,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Heap (Priority Queue)
@@ -140,4 +144,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
