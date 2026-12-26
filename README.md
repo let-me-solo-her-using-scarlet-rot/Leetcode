@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0049-group-anagrams) |
 | [0189-rotate-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
