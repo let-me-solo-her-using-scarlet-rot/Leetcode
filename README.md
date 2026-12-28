@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1109-corporate-flight-bookings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1109-corporate-flight-bookings) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
+| [1480-running-sum-of-1d-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Greedy
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1109-corporate-flight-bookings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1109-corporate-flight-bookings) |
+| [1480-running-sum-of-1d-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1732-find-the-highest-altitude) |
 ## Math
 |  |
