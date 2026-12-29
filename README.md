@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1109-corporate-flight-bookings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1109-corporate-flight-bookings) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0881-boats-to-save-people](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0881-boats-to-save-people) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Timsort
 |  |
 | ------- |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Heap (Priority Queue)
 |  |
@@ -149,4 +152,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
