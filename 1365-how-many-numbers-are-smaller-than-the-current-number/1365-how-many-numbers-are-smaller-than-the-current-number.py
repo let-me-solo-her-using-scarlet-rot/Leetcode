@@ -1,12 +1,22 @@
 class Solution:
     def smallerNumbersThanCurrent(self, nums: list[int]) -> list[int]:
-        sort = sorted(nums)
-        output = []
+        prefix_sum = [0] * (max(nums)+1)
+        o = []
+
         d = {}
-        for i in range(len(sort)):
-            if sort[i] not in d:
-                d[sort[i]] = i
+        for i in nums:
+            d[i] = d.get(i, 0) + 1
+        
         for j in nums:
-            output.append(d[j])
-        return output
+            prefix_sum[j] = d[j]
+
+        for k in range(1, len(prefix_sum)):
+            prefix_sum[k] = prefix_sum[k-1] + prefix_sum[k]
+
+        for l in nums:
+            if l == 0:
+                o.append(0)  
+            else: 
+                o.append(prefix_sum[l-1])
+        return o
         
