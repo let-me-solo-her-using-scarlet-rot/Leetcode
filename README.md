@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -132,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -156,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/let-me-solo-her-using-scarlet-rot/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
